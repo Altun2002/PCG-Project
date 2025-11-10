@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\PCG_Project.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\PCG_Project.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\PCG_ProjectEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\PCG_Project">
+      <UniqueIdentifier>{DE45FC69-5690-3D60-9311-E16B2530941E}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\BSPGenerator.cpp">
+      <Filter>Source\PCG_Project</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\BSPGenerator.h">
+      <Filter>Source\PCG_Project</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\BSPNode.cpp">
+      <Filter>Source\PCG_Project</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\BSPNode.h">
+      <Filter>Source\PCG_Project</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\LandscapeGenerator.cpp">
+      <Filter>Source\PCG_Project</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\LandscapeGenerator.h">
+      <Filter>Source\PCG_Project</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\PCG_Project\PCG_Project.Build.cs">
+      <Filter>Source\PCG_Project</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\PCG_Project\PCG_Project.cpp">
+      <Filter>Source\PCG_Project</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\PCG_Project.h">
+      <Filter>Source\PCG_Project</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\PCG_ProjectCharacter.cpp">
+      <Filter>Source\PCG_Project</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\PCG_ProjectCharacter.h">
+      <Filter>Source\PCG_Project</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\PCG_ProjectGameMode.cpp">
+      <Filter>Source\PCG_Project</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\PCG_ProjectGameMode.h">
+      <Filter>Source\PCG_Project</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\PCG_ProjectPlayerController.cpp">
+      <Filter>Source\PCG_Project</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\PCG_ProjectPlayerController.h">
+      <Filter>Source\PCG_Project</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Combat">
+      <UniqueIdentifier>{64C6F917-C644-3A9E-8DD9-DC81FABFFC90}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\CombatCharacter.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\CombatCharacter.h">
+      <Filter>Source\PCG_Project\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\CombatGameMode.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\CombatGameMode.h">
+      <Filter>Source\PCG_Project\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\CombatPlayerController.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\CombatPlayerController.h">
+      <Filter>Source\PCG_Project\Variant_Combat</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Combat\AI">
+      <UniqueIdentifier>{3211FFD0-F99D-327A-8B4C-773B42D79E1E}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatAIController.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatAIController.h">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatEnemy.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatEnemy.h">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatEnemySpawner.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatEnemySpawner.h">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatStateTreeUtility.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\AI\CombatStateTreeUtility.h">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\AI\EnvQueryContext_Player.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\AI\EnvQueryContext_Player.h">
+      <Filter>Source\PCG_Project\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Combat\Animation">
+      <UniqueIdentifier>{1F3F3213-B2B7-3294-8984-DCADBFE12C81}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Animation\AnimNotify_CheckCombo.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Animation\AnimNotify_CheckCombo.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Animation\AnimNotify_DoAttackTrace.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Animation\AnimNotify_DoAttackTrace.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Combat\Gameplay">
+      <UniqueIdentifier>{AEDF2C52-C06A-3510-A811-2BD473926FF4}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatActivationVolume.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatActivationVolume.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatCheckpointVolume.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatCheckpointVolume.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatDamageableBox.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatDamageableBox.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatDummy.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatDummy.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatLavaFloor.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Gameplay\CombatLavaFloor.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Combat\Interfaces">
+      <UniqueIdentifier>{6084A127-0FC7-36BE-AA9E-6DAF9E2A4BAE}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Interfaces\CombatActivatable.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Interfaces\CombatActivatable.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Interfaces\CombatAttacker.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Interfaces\CombatAttacker.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\Interfaces\CombatDamageable.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\Interfaces\CombatDamageable.h">
+      <Filter>Source\PCG_Project\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Combat\UI">
+      <UniqueIdentifier>{B683EFE7-401F-326A-97AC-2AC3362BDBFC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Combat\UI\CombatLifeBar.cpp">
+      <Filter>Source\PCG_Project\Variant_Combat\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Combat\UI\CombatLifeBar.h">
+      <Filter>Source\PCG_Project\Variant_Combat\UI</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Platforming">
+      <UniqueIdentifier>{4955E2E8-616E-3338-9464-993E908DFF0A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Platforming\PlatformingCharacter.cpp">
+      <Filter>Source\PCG_Project\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Platforming\PlatformingCharacter.h">
+      <Filter>Source\PCG_Project\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Platforming\PlatformingGameMode.cpp">
+      <Filter>Source\PCG_Project\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Platforming\PlatformingGameMode.h">
+      <Filter>Source\PCG_Project\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Platforming\PlatformingPlayerController.cpp">
+      <Filter>Source\PCG_Project\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Platforming\PlatformingPlayerController.h">
+      <Filter>Source\PCG_Project\Variant_Platforming</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_Platforming\Animation">
+      <UniqueIdentifier>{6DCC58C6-4ACA-3D65-BB19-447A43A5543F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_Platforming\Animation\AnimNotify_EndDash.cpp">
+      <Filter>Source\PCG_Project\Variant_Platforming\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_Platforming\Animation\AnimNotify_EndDash.h">
+      <Filter>Source\PCG_Project\Variant_Platforming\Animation</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_SideScrolling">
+      <UniqueIdentifier>{EFA6F511-75A3-3CAC-8707-40EB3D4ABC8B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingCameraManager.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingCameraManager.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingCharacter.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingCharacter.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingGameMode.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingGameMode.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingPlayerController.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\SideScrollingPlayerController.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_SideScrolling\AI">
+      <UniqueIdentifier>{52CDB2B0-E9FA-3099-B741-3DBC7EAA3552}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\AI\SideScrollingAIController.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\AI\SideScrollingAIController.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\AI\SideScrollingNPC.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\AI\SideScrollingNPC.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_SideScrolling\Gameplay">
+      <UniqueIdentifier>{DAE01E0B-BD51-373F-A510-34F1EEB305AC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingPickup.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingPickup.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_SideScrolling\Interfaces">
+      <UniqueIdentifier>{C6C00B29-B047-34E9-9A0A-7E52C2CEB9E6}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\Interfaces\SideScrollingInteractable.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\Interfaces\SideScrollingInteractable.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\PCG_Project\Variant_SideScrolling\UI">
+      <UniqueIdentifier>{4A59EA1A-1796-301B-AB21-0F4AC80191CD}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PCG_Project\Variant_SideScrolling\UI\SideScrollingUI.cpp">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\PCG_Project\Variant_SideScrolling\UI\SideScrollingUI.h">
+      <Filter>Source\PCG_Project\Variant_SideScrolling\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

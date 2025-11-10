@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\altun\\documents\\unreal projects\\pcg_project\\source\\pcg_project\\bspnode.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\altun\\documents\\unreal projects\\pcg_project\\intermediate\\build\\win64\\x64\\pcg_projecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\altun\\documents\\unreal projects\\pcg_project\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\pcg_project\\definitions.pcg_project.h",
+            "c:\\users\\altun\\documents\\unreal projects\\pcg_project\\source\\pcg_project\\bspnode.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\coreuobject\\public\\uobject\\noexporttypes.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\coreuobject\\public\\uobject\\propertyaccessutil.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\coreuobject\\public\\serialization\\testundeclaredscriptstructobjectreferences.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\math\\unitconversion.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\math\\unitconversion.inl",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\internationalization\\polyglottextdata.h",
+            "c:\\users\\altun\\documents\\unreal projects\\pcg_project\\intermediate\\build\\win64\\unrealeditor\\inc\\pcg_project\\uht\\bspnode.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
